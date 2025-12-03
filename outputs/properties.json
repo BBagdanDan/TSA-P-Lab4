@@ -1,0 +1,32 @@
+{
+  "statistics": {
+    "count": 367.0,
+    "mean": 40.16409482288828,
+    "std": 1.3563662448081972,
+    "var": 1.8397293900550906,
+    "min": 37.4521,
+    "q25": 39.10435,
+    "median": 40.649,
+    "q75": 41.2743,
+    "max": 42.039,
+    "skew": -0.6065571231854519,
+    "kurtosis": -1.05848043328632,
+    "cv": 0.03377061653671941
+  },
+  "stationarity": {
+    "adf_statistic": -0.8457345640815753,
+    "adf_pvalue": 0.8053175163763235,
+    "adf_is_stationary": false,
+    "kpss_statistic": 2.919361419101462,
+    "kpss_pvalue": 0.01,
+    "kpss_is_stationary": false
+  },
+  "autocorrelation": {
+    "acf_lag1": 0.9914830108633649
+  },
+  "outliers": {
+    "outlier_count": 0,
+    "outlier_percentage": 0.0,
+    "outlier_indices": []
+  }
+}

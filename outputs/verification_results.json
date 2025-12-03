@@ -1,0 +1,38 @@
+{
+  "Тренд + шум": {
+    "mean_difference": 39.62228288569815,
+    "std_difference": 0.5112735450809014,
+    "mean_relative_error": 0.9865100423754014,
+    "std_relative_error": 0.3769435777670973,
+    "ks_statistic": 1.0,
+    "ks_pvalue": 7.517424364341642e-220,
+    "ks_similar": false,
+    "t_statistic": 328.850307893643,
+    "t_pvalue": 0.0,
+    "t_similar": false
+  },
+  "ARMA": {
+    "mean_difference": 0.008225371592551767,
+    "std_difference": 0.522531001276284,
+    "mean_relative_error": 0.0002047941483263349,
+    "std_relative_error": 0.3852432949256928,
+    "ks_statistic": 0.1907356948228883,
+    "ks_pvalue": 2.9847463411741803e-06,
+    "ks_similar": false,
+    "t_statistic": 0.06799892594846887,
+    "t_pvalue": 0.9458068985659962,
+    "t_similar": true
+  },
+  "Тренд + сезонність": {
+    "mean_difference": -0.013133967491384624,
+    "std_difference": -0.005215051290839323,
+    "mean_relative_error": 0.0003270076805988331,
+    "std_relative_error": 0.003844869562920253,
+    "ks_statistic": 0.09536784741144415,
+    "ks_pvalue": 0.07098522316646214,
+    "ks_similar": true,
+    "t_statistic": -0.1314231580386654,
+    "t_pvalue": 0.8954766826722376,
+    "t_similar": true
+  }
+}
